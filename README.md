@@ -14,4 +14,4 @@ Public pages:
 - Terms of Service: https://ndoreste.github.io/ia-radar-hermes-legal/terms/
 - Privacy Policy: https://ndoreste.github.io/ia-radar-hermes-legal/privacy/
 
-Contact: ndoreste@gmail.com
+Contact: naudoreste@gmail.com
